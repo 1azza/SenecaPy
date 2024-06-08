@@ -1,6 +1,11 @@
 SenecaPy
 --------
 **PLEASE NOTE I HAVE NOT WORKED ON THIS PROJECT IN A WHILE AND IT MAY NOT BE WORKING**
+The reverse engineering process involved:
+	•	Analyzing network traffic to identify API endpoints and their parameters.
+	•	Decoding and understanding the structure of requests and responses.
+	•	Handling authentication and session management.
+	•	Ensuring compatibility with various functionalities offered by Seneca Learning.
 
 A python library to interact with the senecalearning.com API
 
